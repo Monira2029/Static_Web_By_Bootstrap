@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tourism</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- INLINE CSS -->
+    <style>
+
+        /* NAVBAR */
+        #img-nav {
+            width: 200px;
+            height: 50px;
+            border-radius: 30%;
+            cursor: pointer;
+        }
+
+        nav.navbar:hover {
+            background-color: burlywood !important;
+            color: antiquewhite !important;
+        }
+
+        .navbar-nav .nav-link {
+            font-size: large;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+        }
+
+        .navbar-nav .nav-link:active {
+            color: red !important;
+        }
+
+        /* BANNER */
+        .banner {
+            margin-top: 5px;
+            height: 700px;
+            width: 100%;
+            background-image: url("assets/images/Banner-1.jpg");
+            background-size: cover;
+            background-position: center;
+        }
+        .banner-div {
+            padding-top: 150px;
+            font-size: large;
+            font-weight: 600;
+            font-family: 'Courier New', Courier, monospace;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+        }
+        .btn-banner {
+            cursor: pointer;
+            padding: 15px;
+            background-color: black;
+            color: red;
+            border: none;
+            border-radius: 5%;
+            font-weight: 500;
+        }
+        .btn-banner:hover {
+            color: black;
+            background-color: burlywood;
+        }
+
+        /* DESTINATION SECTION */
+        .destination {
+            background-color: rgb(204, 204, 243);
+            margin-top: 5px;
+            padding: 50px 20px;
+        }
+        #h1 {
+            font-weight: 600;
+            text-align: center;
+            color: red;
+        }
+        .destination-div {
+            width: 600px;
+            height: 400px;
+            background-color: rgb(212, 207, 201);
+            text-align: center;
+            border-radius: 10px;
+            padding: 20px;
+        }
+        .destination-div:hover {
+            background-color: rgb(242, 255, 196);
+        }
+        .destination-div button {
+            cursor: pointer;
+            background-color: aqua;
+            border: none;
+            border-radius: 5px;
+            padding: 10px;
+        }
+        .destination-div button:hover {
+            background-color: black;
+            color: aqua;
+        }
+
+        /* FOOTER */
+        .footer {
+            background-color: rgb(11, 11, 129);
+            color: white;
+            padding: 50px;
+            margin-top: 5px;
+        }
+        .footer ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .footer ul li {
+            cursor: pointer;
+        }
+
+        /* MEDIA QUERIES */
+        @media only screen and (max-width: 768px) {
+            /* Banner */
+            .banner {
+                height: auto;
+                padding: 25px;
+            }
+
+            /* Destination cards */
+            .destination-div {
+                width: 100%;
+                height: auto;
+            }
+
+            #img-nav {
+                width: 150px;
+                height: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg" style="background-color: antiquewhite;">
+    <div class="container">
+        <a class="navbar-brand">
+            <img src="assets/images/lg.png" id="img-nav">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+            <ul class="navbar-nav">
+                <li class="nav-item px-3"><a class="nav-link">Home</a></li>
+                <li class="nav-item px-3"><a class="nav-link">Destinations</a></li>
+                <li class="nav-item px-3"><a class="nav-link">Packages</a></li>
+                <li class="nav-item px-3"><a class="nav-link">Contact Us</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- BANNER -->
+<section class="banner">
+    <div class="banner-div container text-center">
+        <h2>Travel: Unlock a Better Life</h2>
+        <h5>
+            Our goal is to provide a guided and destined service to the honorable <br>
+            guest to have a insightful tour with. Our goal is to provide a guided <br>
+            and destined service to the honorable guest to have a insightful tour with...
+        </h5>
+        <button class="btn-banner mt-3">Discover More</button>
+    </div>
+</section>
+
+<!-- DESTINATION SECTION -->
+<section class="destination">
+    <h1 id="h1">YOUR DESTINATIONS</h1>
+
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+
+            <!-- Bangladesh -->
+            <div class="col-md-6 d-flex justify-content-center mb-4">
+                <div class="destination-div">
+                    <h2>Bangladesh</h2>
+                    <img src="assets/images/bd.jpg" width="200" height="200">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas aspernatur molestias vel corrupti incidunt delectus exercitationem.</p>
+                    <button>Explore</button>
+                </div>
+            </div>
+
+            <!-- London -->
+            <div class="col-md-6 d-flex justify-content-center mb-4">
+                <div class="destination-div">
+                    <h2>London</h2>
+                    <img src="assets/images/london.jpg" width="200" height="200">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas aspernatur molestias vel corrupti incidunt delectus exercitationem.</p>
+                    <button>Explore</button>
+                </div>
+            </div>
+
+            <!-- France -->
+            <div class="col-md-6 d-flex justify-content-center mb-4">
+                <div class="destination-div">
+                    <h2>France</h2>
+                    <img src="assets/images/itali.webp" width="200" height="200">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas aspernatur molestias vel corrupti incidunt delectus exercitationem.</p>
+                    <button>Explore</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+
+            <!-- Quick Links -->
+            <div class="col-md-4 mb-4">
+                <h3>Quick Links:</h3>
+                <ul>
+                    <li>Home</li><br>
+                    <li>Destinations</li><br>
+                    <li>Packages</li><br>
+                    <li>Contact Us</li>
+                </ul>
+            </div>
+
+            <!-- Copyright -->
+            <div class="col-md-4 mb-4">
+                <h3>Our Copyright Details:</h3>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet voluptatem praesentium in enim at reprehenderit distinctio accusamus expedita.
+            </div>
+
+            <!-- Social -->
+            <div class="col-md-4 mb-4">
+                <h3>Stay Connected with Us</h3>
+                <ul>
+                    <li><i class="fab fa-facebook"></i> Facebook</li><br>
+                    <li><i class="fab fa-linkedin"></i> LinkedIn</li><br>
+                    <li><i class="fab fa-twitter"></i> Twitter</li><br>
+                    <li><i class="fab fa-youtube"></i> YouTube</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
